@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - ADUNU FAMILY</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-box">
+
+            <h1>
+                🎉 Welcome To ADUNU FAMILY
+            </h1>
+
+            <p id="welcomeMessage">
+                Loading user info...
+            </p>
+
+            <div id="birthdayCard">
+
+            <p id="aiWish"></p>
+            
+            <div id="notificationBox">
+
+    🔔 Birthday Notification
+
+</div>
+
+    <h1>
+        🎉 HAPPY BIRTHDAY 🎂
+    </h1>
+
+    <p id="birthdayText"></p>
+
+</div>
+
+
+            <div class="profile-card">
+
+                <!-- ================= CREATE POST ================= -->
+
+<div class="post-box">
+
+    <h2>
+        📸 Share Family Memory
+    </h2>
+
+    <form id="postForm">
+
+        <input
+            type="text"
+            id="caption"
+            placeholder="Write something beautiful ❤️"
+            required
+        >
+
+        <input
+            type="file"
+            id="postImage"
+            accept="image/*"
+            required
+        >
+
+        <button type="submit">
+
+            Upload Memory
+
+        </button>
+
+    </form>
+
+</div>
+
+
+
+<!-- ================= POSTS FEED ================= -->
+
+<div id="postsContainer">
+
+</div>
+
+    <img
+        id="profilePic"
+        src=""
+        alt="Profile Picture"
+    >
+
+    <h2>
+        👤 Family Member
+    </h2>
+
+    <p id="userName"></p>
+
+    <p id="userEmail"></p>
+
+    <p id="userBirthday"></p>
+
+</div>
+
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
